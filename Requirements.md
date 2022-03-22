@@ -1,0 +1,18 @@
+For FlowScanner to run, there are some requirements:
+
+# IMPORTANT
+* The script requires Python 3.10 (or higher), any older version will not work!
+* [Nmap](https://nmap.org/) - The script uses Nmap to perform the scans. Installation of Nmap using snap, can cause **issues** with the NSE scripts. So it is recommended to install Nmap using apt (on Ubuntu), or Pacman (on Arch).
+
+# Optional (but recommended)
+In order to get the included Nmap expansion [scripts](https://github.com/aretsmarvin/FlowScanner/tree/main/Files/Scripts) to work, the following tools need to be installed on the system:
+* Nuclei
+   * For Nuclei [Go (lang)](https://go.dev/) is required on the system.
+   * When Go is installed, run `go install -v github.com/projectdiscovery/nuclei/v2/cmd/nuclei@latest`
+* [SSH-audit](https://github.com/jtesta/ssh-audit)
+   * The installation of SSH-audit can be done using `sudo apt install ssh-audit`
+* [TestSSL](https://testssl.sh/)
+   * TestSSL just needs to be downloaded and placed in the home folder.
+   * When the home folder is not `/home/ubuntu` the NSE script should be modified, using the correct path.
+* [WhatWeb](https://github.com/urbanadventurer/WhatWeb/)
+   * The installation of WhatWeb can be done using `sudo apt install whatweb`
