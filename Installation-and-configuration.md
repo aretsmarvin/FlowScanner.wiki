@@ -1,5 +1,5 @@
 # Installation
-When all the [requirements](/Requirements) are installed, the Python requirements for the script can be installed:
+When all the [[requirements|Requirements]] are installed, the Python requirements for the script can be installed:
 
 ```bash
 $ pip3 install -r requirements.txt
