@@ -1,7 +1,7 @@
 To use the script, the following command can be used:
 
 ```bash
-$ sudo python3.10 MainWithObserver.py 
+$ sudo FlowScanner
 ```
 
 This command will run the file observer. It does nothing, until you put a flow file in the 'flow_file_folder' folder, specified in the `.env` file.
