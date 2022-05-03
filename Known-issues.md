@@ -1,1 +1,1 @@
-If you host the scanner and MySQL server on different machines. Make sure the time(zone) on both server is the same.
+If you host the scanner and MySQL server on different machines. Make sure the time(zone) on both servers is the same.
