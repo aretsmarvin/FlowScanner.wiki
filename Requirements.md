@@ -4,6 +4,14 @@ For FlowScanner to run, there are some requirements:
 * The script requires [Python](https://www.python.org/) 3.10 (or higher), any older version will not work!
 * [Nmap](https://nmap.org/) - The script uses Nmap to perform the scans. Installation of Nmap using snap, can cause **issues** with the NSE scripts. So it is recommended to install Nmap using apt (on Ubuntu), or Pacman (on Arch).
 * After the Nmap scans are done, results are imported in [IVRE rocks](https://ivre.rocks/). An running installation of IVRE is required. Following the [installation manual](https://doc.ivre.rocks/en/latest/install/fast-install-and-first-run.html) of IVRE is enough.
+* A running MySQL database, to do so:
+   * `sudo apt install mysql-server`
+   * `sudo mysql` 
+   * `CREATE DATABASE FILL_IN_DATABASE_NAME_HERE;`
+   * `CREATE USER 'FILL_IN_DATABASE_USER_HERE'@'localhost' IDENTIFIED  BY 'FILL_IN_A_PASSWORD_HERE'; `
+   * `GRANT ALL ON FILL_IN_DATABASE_NAME_HERE.* to 'FILL_IN_DATABASE_USER_HERE'@'localhost';`
+   * `FLUSH PRIVILEGES;`
+   * `exit` 
 
 # Optional (but recommended)
 In order to get the included Nmap expansion [scripts](https://github.com/aretsmarvin/FlowScanner/tree/main/Files/Scripts) to work, the following tools need to be installed on the system:
